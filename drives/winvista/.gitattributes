@@ -1,0 +1,4 @@
+# PCEmu Media v1 hdd
+.gitattributes text eol=lf -filter -ident -working-tree-encoding
+manifest.bin -text -filter -ident -working-tree-encoding -merge -diff
+part-*.bin -text -filter -ident -working-tree-encoding -merge -diff
